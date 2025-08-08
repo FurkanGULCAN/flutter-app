@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>E-posta Doğrulama Kodu</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9fb; color: #222; margin: 0; padding: 0; }
+    .container { max-width: 480px; margin: 40px auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 24px #0001; padding: 32px 24px; }
+    .logo { display: block; margin: 0 auto 24px auto; max-width: 120px; }
+    h1 { color: #2563eb; font-size: 1.5rem; margin-bottom: 12px; }
+    p { font-size: 1.1rem; color: #333; margin-bottom: 18px; }
+    .code { font-size: 2rem; color: #2563eb; letter-spacing: 4px; font-weight: bold; background: #f1f5f9; padding: 12px 0; border-radius: 8px; text-align: center; margin-bottom: 18px; }
+    .footer { color: #888; font-size: 0.95rem; margin-top: 32px; text-align: center; }
+    @media (max-width: 600px) { .container { padding: 16px 4px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://www.ispder.org.tr/logo.png" alt="İSPDER Logo" class="logo" />
+    <h1>E-posta Doğrulama Kodunuz</h1>
+    <p>Sayın <b>{{name}}</b>,</p>
+    <p>Kayıt işleminizi tamamlamak için aşağıdaki doğrulama kodunu kullanınız:</p>
+    <div class="code">{{code}}</div>
+    <p>Bu kod 10 dakika boyunca geçerlidir.</p>
+    <div class="footer">
+      <span>Bu e-posta otomatik olarak gönderilmiştir, lütfen yanıtlamayınız.</span>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>İletişim Formu Başarıyla Alındı</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9fb; color: #222; margin: 0; padding: 0; }
+    .container { max-width: 480px; margin: 40px auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 24px #0001; padding: 32px 24px; }
+    .logo { display: block; margin: 0 auto 24px auto; max-width: 120px; }
+    h1 { color: #2563eb; font-size: 1.5rem; margin-bottom: 12px; }
+    p { font-size: 1.1rem; color: #333; margin-bottom: 18px; }
+    .footer { color: #888; font-size: 0.95rem; margin-top: 32px; text-align: center; }
+    @media (max-width: 600px) { .container { padding: 16px 4px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://www.ispder.org.tr/logo192.png" alt="İSPDER Logo" class="logo" />
+    <h1>Formunuz Bize Ulaştı!</h1>
+    <p>Sayın <b>{{name}}</b>,</p>
+    <p>İletişim formunuz başarıyla alınmıştır. En kısa sürede size dönüş yapacağız.</p>
+    <p>İyi günler dileriz.<br><b>İSPDER - İşyeri Sağlık Personeli Derneği</b></p>
+    <div class="footer">
+      <span>Bu e-posta otomatik olarak gönderilmiştir, lütfen yanıtlamayınız.</span>
+    </div>
+  </div>
+</body>
+</html>
